@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CC Team Guide</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; background-color: #121212; color: #e0e0e0; margin: 0; padding: 20px; display: flex; justify-content: center; }
+        .card { background: #1e1e1e; padding: 40px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); max-width: 700px; border: 1px solid #333; }
+        .lang-switch { margin-bottom: 30px; text-align: center; }
+        button { padding: 10px 20px; cursor: pointer; border: 1px solid #444; border-radius: 5px; background: #2a2a2a; color: #fff; margin: 0 5px; transition: 0.3s; }
+        button:hover { background: #444; border-color: #666; }
+        h1, h2 { color: #ffffff; }
+        h3 { color: #bb86fc; border-bottom: 1px solid #333; padding-bottom: 5px; margin-top: 25px; }
+        .content { display: none; }
+        .active { display: block; }
+        hr { border: 0; border-top: 1px solid #333; margin: 20px 0; }
+        .channel-name { color: #f9a825; font-weight: bold; }
+        .form-box { background: #252525; padding: 20px; border-radius: 8px; margin-top: 20px; border: 1px solid #444; }
+        textarea { width: 100%; height: 160px; background: #121212; color: #fff; border: 1px solid #444; padding: 10px; border-radius: 5px; box-sizing: border-box; resize: vertical; font-family: monospace; }
+        .copy-btn { margin-top: 10px; background: #bb86fc; color: #121212; font-weight: bold; width: 100%; border: none; padding: 10px; cursor: pointer; border-radius: 5px; }
+        .copy-btn:hover { background: #9965f4; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="lang-switch">
+        <button onclick="showLang('de')">Deutsch</button>
+        <button onclick="showLang('en')">English</button>
+        <button onclick="showLang('fr')">Français</button>
+    </div>
+
+    <!-- DEUTSCH -->
+    <div id="de" class="content active">
+        <h1>📘 CONTENT CREATOR GUIDE</h1>
+        <h2>WILLKOMMEN IM CC-TEAM! 🎬</h2>
+        <p>1. Gehe zu <span class="channel-name">#🥊︲new</span> und poste das ausgefüllte Formular:</p>
+        <div class="form-box">
+            <textarea id="form-de" readonly>Discord User: 
+Discord ID: 
+Roblox User: 
+Roblox ID:
+Plattform: 
+TikTok User:
+Link: </textarea>
+            <button class="copy-btn" onclick="copyForm('form-de')">Formular kopieren</button>
+        </div>
+        <hr>
+        <h3>🏆 Die Tiers</h3>
+        <p><strong>🌱 Tier 1</strong>: Erstelle Videos & Streams über das Spiel für deine <strong>Discord CC-Rolle</strong>.</p>
+        <p><strong>⭐ Tier 2</strong>: Nach ein paar Videos schaltest du frei: <ul><li>In-game Rollen & Freecam</li><li>Später: <strong>Content Creator Panel</strong></li></ul></p>
+        <p><strong>👑 Tier 3</strong>: Für Fortgeschrittene: <ul><li><strong>Laufbänder verlosen</strong> & selbst erhalten</li><li>Erhalte <strong>Robux Gamepasses</strong> für dich oder Verlosungen!</li></ul></p>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="en" class="content">
+        <h1>📘 CONTENT CREATOR GUIDE</h1>
+        <h2>WELCOME TO THE CC TEAM! 🎬</h2>
+        <p>1. Go to <span class="channel-name">#🥊︲new</span> and post the filled-out form:</p>
+        <div class="form-box">
+            <textarea id="form-en" readonly>Discord User: 
+Discord ID: 
+Roblox User: 
+Roblox ID:
+Platform: 
+TikTok User:
+Link: </textarea>
+            <button class="copy-btn" onclick="copyForm('form-en')">Copy Form</button>
+        </div>
+        <hr>
+        <h3>🏆 The Tiers</h3>
+        <p><strong>🌱 Tier 1</strong>: Make videos & streams about the game to get your <strong>Discord CC role</strong>.</p>
+        <p><strong>⭐ Tier 2</strong>: After a few videos, you'll level up to get: <ul><li>In-game roles & Freecam</li><li>Later: <strong>Content Creator Panel</strong></li></ul></p>
+        <p><strong>👑 Tier 3</strong>: Achievable through more videos: <ul><li><strong>Give away treadmills</strong> & get them yourself</li><li>Receive <strong>Robux gamepasses</strong> (also for giveaways!)</li></ul></p>
+    </div>
+
+    <!-- FRANÇAIS -->
+    <div id="fr" class="content">
+        <h1>📘 GUIDE DES CRÉATEURS</h1>
+        <h2>BIENVENUE DANS L'ÉQUIPE CC ! 🎬</h2>
+        <p>1. Allez dans <span class="channel-name">#🥊︲new</span> et postez le formulaire rempli :</p>
+        <div class="form-box">
+            <textarea id="form-fr" readonly>Utilisateur Discord : 
+ID Discord : 
+Utilisateur Roblox : 
+ID Roblox :
+Plateforme : 
+Utilisateur TikTok :
+Lien : </textarea>
+            <button class="copy-btn" onclick="copyForm('form-fr')">Copier le formulaire</button>
+        </div>
+        <hr>
+        <h3>🏆 Les Niveaux</h3>
+        <p><strong>🌱 Tier 1</strong> : Faites des vidéos & streams sur le jeu pour obtenir votre <strong>rôle Discord CC</strong>.</p>
+        <p><strong>⭐ Tier 2</strong> : Après quelques vidéos, vous débloquez : <ul><li>Rôles en jeu & Freecam</li><li>Plus tard : <strong>Panneau Créateur de Contenu</strong></li></ul></p>
+        <p><strong>👑 Tier 3</strong> : Accessible via plus de vidéos : <ul><li><strong>Faire gagner des tapis roulants</strong> & les obtenir vous-même</li><li>Recevoir des <strong>Gamepasses Robux</strong> (aussi pour des cadeaux !)</li></ul></p>
+    </div>
+</div>
+
+<script>
+    function showLang(lang) {
+        document.querySelectorAll('.content').forEach(div => div.classList.remove('active'));
+        document.getElementById(lang).classList.add('active');
+    }
+    function copyForm(id) {
+        const textarea = document.getElementById(id);
+        textarea.select();
+        document.execCommand("copy");
+        alert("Kopiert / Copied / Copié !");
+    }
+</script>
+</body>
+</html>
